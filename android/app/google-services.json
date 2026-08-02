@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771069592852",
+    "project_id": "silabad-29bde",
+    "storage_bucket": "silabad-29bde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771069592852:android:a6af854ec4ab6304c6ae01",
+        "android_client_info": {
+          "package_name": "com.example.silabad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCall-Hshp9n6m_u0enKO0aLSHHDRKJ_LE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
